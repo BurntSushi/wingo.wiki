@@ -1,1 +1,1 @@
-* [Screenshots][Screenshots]
+* [Screenshots](./Screenshots)
