@@ -1,1 +1,1 @@
-Welcome to the wingo wiki!
+* [Screenshots](./wiki/Screenshots)
