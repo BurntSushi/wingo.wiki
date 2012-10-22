@@ -1,0 +1,6 @@
+#!/bin/sh
+
+for f in *.png; do
+  convert $f -thumbnail 20% thumbs/$f;
+done
+
