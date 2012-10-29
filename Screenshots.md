@@ -13,7 +13,7 @@ Horizontal automatic tiling layout.
 [![Horizontal tiling](screenshots/thumbs/tiling-horizontal.png)](screenshots/tiling-horizontal.png)
 
 
-Vertical tiling layout with the transparency hook enabled (requires a compositing manager like `xcompmgr`).
+Vertical tiling layout with the transparency hook enabled (requires a compositing manager like `compton`).
 
 [![Transparency with xcompmgr](screenshots/thumbs/tiling-xcompmgr-transparency.png)](screenshots/tiling-xcompmgr-transparency.png)
 
