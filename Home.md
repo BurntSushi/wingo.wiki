@@ -2,7 +2,7 @@
 
 ## Unofficial Guides
 Setting up a Title Bar in Wingo:
-* [Title Bar](./wiki/Title-Bar-Guides) 
+* [[Title Bar|Title-Bar-Guides]]
 
 ## Official Irc
 irc.freenode.net
