@@ -1,4 +1,4 @@
-* [Screenshots](./wiki/Screenshots)
+* [[Screenshots]]
 
 ## Unofficial Guides
 Setting up a Title Bar in Wingo:
